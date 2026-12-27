@@ -1,0 +1,30 @@
+[theme]
+base = "light"
+primaryColor = "#A8351F"
+backgroundColor = "#F5EFE3"
+secondaryBackgroundColor = "#FFFCF5"
+textColor = "#221C17"
+linkColor = "#A8351F"
+linkUnderline = false
+borderColor = "#D9CEB9"
+dataframeBorderColor = "#D9CEB9"
+dataframeHeaderBackgroundColor = "#EBE2D0"
+dataframeHeaderTextColor = "#221C17"
+baseFontSize = 16
+baseRadius = "0.25rem"
+buttonRadius = "0.25rem"
+showSidebarBorder = true
+showWidgetBorder = true
+paddingTop = "2rem"
+font = "IBM Plex Sans:https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap, system-ui, sans-serif"
+headingFont = "Young Serif:https://fonts.googleapis.com/css2?family=Young+Serif&display=swap, Georgia, serif"
+
+[theme.sidebar]
+primaryColor = "#A8351F"
+backgroundColor = "#EBE2D0"
+secondaryBackgroundColor = "#FFFCF5"
+textColor = "#221C17"
+borderColor = "#D9CEB9"
+linkColor = "#A8351F"
+baseRadius = "0.25rem"
+buttonRadius = "0.25rem"
