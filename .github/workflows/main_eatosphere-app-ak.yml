@@ -1,6 +1,10 @@
 # Docs for the Azure Web Apps Deploy action: https://github.com/Azure/webapps-deploy
 # More GitHub Actions for Azure: https://github.com/Azure/actions
 # More info on Python, GitHub Actions, and Azure App Service: https://aka.ms/python-webapps-actions
+#
+# Required Azure App Service Startup Command (set in Azure Portal -> Configuration):
+#   python -m streamlit run app/app.py --server.port 8000 --server.address 0.0.0.0 --server.headless true
+# Configure GROQ_API_KEY, GROQ_MODEL_ID, DATABASE_URL, and optional MYSQL_SSL_CA as App Settings.
 
 name: Build and deploy Python app to Azure Web App - eatosphere-app-ak
 
