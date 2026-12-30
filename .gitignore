@@ -1,18 +1,32 @@
+# Environment variables & secrets (NEVER commit real credentials)
 .env
 **/.env
 *.env.local
+.streamlit/secrets.toml
+**/.streamlit/secrets.toml
+
+# Python virtual environments & bytecode
 .venv/
 venv/
+antenv/
 __pycache__/
 *.py[cod]
+*$py.class
 .pytest_cache/
+.coverage
+htmlcov/
+
+# ETL runtime artifacts & temporary databases
 logs/
+**/logs/
 *.sqlite
 *.db
+etl/data/bronze/
+etl/data/quarantine/
+etl/data/reports/
+
+# OS & editor files
 .DS_Store
-
-.streamlit/secrets.toml
-**/.streamlit/secrets.toml
-
-.streamlit/secrets.toml
-**/.streamlit/secrets.toml
+Thumbs.db
+.vscode/
+.idea/
