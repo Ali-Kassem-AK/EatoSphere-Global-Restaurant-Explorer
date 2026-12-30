@@ -2,7 +2,8 @@
 
 > An end-to-end **data engineering, analytics, orchestration, and AI-assisted dining discovery platform** uniting a Medallion ETL pipeline (`Bronze → Silver → Gold`), a normalized MySQL 8.0 warehouse, Apache Airflow 3.4.0 orchestration, and a warm editorial **Streamlit** web application styled as a *Printed Field Guide*.
 
-![CI](https://github.com/Ali-Kassem-AK/Eatoshere-Global-Restaurant-Explorer/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/Ali-Kassem-AK/EatoSphere-Global-Restaurant-Explorer/actions/workflows/ci.yml/badge.svg)
+![License: MIT](https://img.shields.io/badge/License-MIT-EBE2D0?style=flat-square&labelColor=221C17)
 ![Python](https://img.shields.io/badge/Python-3.11-1D5A70?style=flat-square&logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.69.0-A8351F?style=flat-square&logo=streamlit&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-8.0%2B-2E5240?style=flat-square&logo=mysql&logoColor=white)
@@ -285,7 +286,7 @@ Splitting and deduplicating multi-label cuisine tags yields **323 distinct cuisi
 ## Repository Structure
 
 ```text
-Eatoshere-Global-Restaurant-Explorer/
+EatoSphere-Global-Restaurant-Explorer/
 ├── .github/
 │   └── workflows/
 │       ├── ci.yml                              # Automated syntax + ETL & Airflow test suite
@@ -363,6 +364,7 @@ Eatoshere-Global-Restaurant-Explorer/
 │   └── ETL_ARCHITECTURE.md                     # Medallion pipeline design & CLI reference
 ├── .editorconfig                               # Consistent UTF-8, LF & indentation rules
 ├── .gitignore                                  # Consolidated secret, venv & runtime artifact ignores
+├── LICENSE                                     # MIT License
 ├── requirements.txt                            # Root pointer (`-r app/requirements.txt`) for Azure
 └── README.md
 ```
@@ -539,4 +541,9 @@ EatoSphere uses a warm **Printed Field Guide** theme defined once in `app/ui/tok
 - Add cultural profiles (`DESTINATION_CULTURE`) for the 10 expansion markets (Saudi Arabia, Jordan, Italy, Spain, France, Germany, Japan, Morocco, Lebanon).
 - Support automatic country seeding directly inside `etl/pipeline/etl/load_silver.py` using `Country-Code.xlsx` / ISO lookup metadata.
 - Add automated Playwright visual checks and optional `ruff` formatting checks to CI.
-- Add a repository `LICENSE` file (e.g., MIT) and configure GitHub repository description, topics, and live deployment URL.
+
+---
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).

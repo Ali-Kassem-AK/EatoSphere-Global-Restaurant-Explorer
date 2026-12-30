@@ -1,6 +1,6 @@
 # Apache Airflow Setup & Deployment Guide
 
-This guide covers installing, configuring, verifying, and running the **Apache Airflow 3.4.0 (Python 3.11)** orchestration layer (`airflow/`) for the [Eatoshere-Global-Restaurant-Explorer](https://github.com/Ali-Kassem-AK/Eatoshere-Global-Restaurant-Explorer) repository.
+This guide covers installing, configuring, verifying, and running the **Apache Airflow 3.4.0 (Python 3.11)** orchestration layer (`airflow/`) for the [EatoSphere-Global-Restaurant-Explorer](https://github.com/Ali-Kassem-AK/EatoSphere-Global-Restaurant-Explorer) repository.
 
 ---
 

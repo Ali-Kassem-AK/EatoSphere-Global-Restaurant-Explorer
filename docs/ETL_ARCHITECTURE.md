@@ -1,6 +1,6 @@
 # Global Restaurant Explorer Platform — ETL Architecture
 
-**Project:** [Eatoshere-Global-Restaurant-Explorer](https://github.com/Ali-Kassem-AK/Eatoshere-Global-Restaurant-Explorer)  
+**Project:** [EatoSphere-Global-Restaurant-Explorer](https://github.com/Ali-Kassem-AK/EatoSphere-Global-Restaurant-Explorer)  
 **Target Database:** `zomato_restaurant_explorer` (MySQL 8.0+ / InnoDB / `utf8mb4`)  
 **Base Source Dataset:** `etl/data/raw/zomato_cleaned.csv` (`9,550` rows, `21` columns)  
 **Expansion Batches:** `etl/data/scraped_batches/*.csv` (`2,000` valid rows + `3` QA quarantine test rows)  
